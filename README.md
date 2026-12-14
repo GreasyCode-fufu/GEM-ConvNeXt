@@ -14,6 +14,8 @@
 
 结果为 seed 42、43、44 的算术均值。最高分配置的共同决策偏移及方案筛选使用过固定 CLE 测试集，97.688% 为探索性系统结果。
 
+完整双分支方案还在 BUSI、CUB、COVID、TCGA、Kvasir 和 LIMUC 上进行了目标域重训与验证集校准。相对各数据集的单视图 ConvNeXt-Tiny，对应 Macro-F1 在五个数据集上提高，在 TCGA 上降低 0.12 个百分点。[泛化实验说明](docs/GENERALIZATION.md) · [逐种子结果](results/generalization_per_seed.csv) · [均值、标准差和配对差](results/generalization_summary.csv)
+
 ## 运行推理
 
 安装匹配的 PyTorch 和 torchvision 后执行 `python -m pip install -r requirements.txt`。从 [GitHub Releases](https://github.com/GreasyCode-fufu/GEM-ConvNeXt/releases) 下载所用种子的 `v6f-retrained-seed*.pth` 和 `v5xrm2-seed*.pth`，放入本地 `weights/`。推理脚本会在加载前核对 SHA-256。
@@ -32,6 +34,6 @@ python predict.py --weights-dir weights --seed 42 --config configs/eight_forward
 - [数据划分、公开范围和原始权重核验](docs/DATA_AND_REPRODUCTION.md)
 - [最高分推理配置](configs/winner.json) · [8 次前向对照](configs/eight_forward.json)
 - [逐种子完整系统比较](results/system_comparison.csv) · [基线对照](results/plain_convnext_ablation.csv) · [网络和训练消融](results/training_ablation.csv)
-- [原版多尺度消融](results/cle_main_results.csv) · [原图复跑汇总](results/winner_replay.json)
+- [原版多尺度消融](results/cle_main_results.csv) · [原图复跑汇总](results/winner_replay.json) · [原版单网跨域消融](results/crossdomain_ablation.csv)
 
 源项目为 GEM-ConvNeXt 发布快照和 GEM-ConvNeXt-copy 的 `a1b074b624c3597e44d02988a520b733fc1ca511`。这里保留与 GEM 相关的模型工厂及训练代码，另提供支持本地路径的推理入口。ConvNeXt 上游许可见 [第三方声明](third_party/ConvNeXt-LICENSE.txt)。
