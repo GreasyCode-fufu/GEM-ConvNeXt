@@ -1,0 +1,20 @@
+{
+  "common_label_order": true,
+  "reference_origin": "CLE split with seeds 42, 43, 44",
+  "mean_macro_f1": {
+    "convnext_original/1": 0.948914206153634,
+    "convnext_original/4": 0.9553924219914933,
+    "convnext_original/8": 0.9553719650387458,
+    "convnext_series_c/1": 0.948914206153634,
+    "convnext_series_c/4": 0.9553924219914933,
+    "convnext_series_c/8": 0.9553719650387458,
+    "convnext_retrained/1": 0.9565827448045939,
+    "convnext_retrained/4": 0.9607936206259282,
+    "convnext_retrained/8": 0.9620656454263278
+  },
+  "historical_series_same_checkpoint_by_seed": {
+    "42": true,
+    "43": true,
+    "44": true
+  }
+}

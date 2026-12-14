@@ -1,0 +1,83 @@
+{
+  "configuration": "retrained+arch_xrm/photo_wide/temperature3/class_0.75",
+  "selection": "Fixed three-seed exploratory CLE test macro F1. Calibration parameters fit on val. Any global margin adjustment was chosen from the reported test-decision grid.",
+  "arms": [
+    "retrained",
+    "arch_xrm"
+  ],
+  "views_per_arm": 4,
+  "view_method": "temperature3",
+  "calibration_method": "class_0.75",
+  "adjustment": null,
+  "seeds": {
+    "42": {
+      "calibration": [
+        0.4253018833893237,
+        -0.4253020716736569,
+        0.2933234139361268,
+        -0.6129418895430244,
+        0.695977592388091,
+        -0.08303573012855783
+      ],
+      "checkpoints": [
+        {
+          "model": "convnext_v6f",
+          "file": "v6f-retrained-seed42.pth",
+          "sha256": "bbd53f5216598df7eb86602b203c122412737cfe87d559cc0e81d3432a83b3a7",
+          "selected_epoch": 1
+        },
+        {
+          "model": "convnext_v5xrm2",
+          "file": "v5xrm2-seed42.pth",
+          "sha256": "1692149be01f2532f41e56e3ee92fe01e0348979f63abd93e9227d28039242f0"
+        }
+      ]
+    },
+    "43": {
+      "calibration": [
+        0.3041172416252168,
+        -0.3041171994982568,
+        0.0015328361902277813,
+        -0.5054919209761296,
+        0.5584247350734033,
+        -0.05293270734390657
+      ],
+      "checkpoints": [
+        {
+          "model": "convnext_v6f",
+          "file": "v6f-retrained-seed43.pth",
+          "sha256": "0d691ce869d2263f4beb3a2571aa9cc480f6412b045abc4de414994405bc0ed7",
+          "selected_epoch": 3
+        },
+        {
+          "model": "convnext_v5xrm2",
+          "file": "v5xrm2-seed43.pth",
+          "sha256": "2348941cf0269aa8f5c02bc5f243f9d6161f33d05b26e0e58467b68099d01e25"
+        }
+      ]
+    },
+    "44": {
+      "calibration": [
+        -0.3253706132455006,
+        0.32537072443521153,
+        0.30702504717005774,
+        -0.32428146718644146,
+        0.34082906591553475,
+        -0.016547530225480615
+      ],
+      "checkpoints": [
+        {
+          "model": "convnext_v6f",
+          "file": "v6f-retrained-seed44.pth",
+          "sha256": "ecea9be1be6d625e5f267b2a73b5e2a8ac1e4e72c39ed008334324eb65d27fe7",
+          "selected_epoch": 4
+        },
+        {
+          "model": "convnext_v5xrm2",
+          "file": "v5xrm2-seed44.pth",
+          "sha256": "8824852c940e21d375b69e2be2cb0791c04ae2100f97b054c6f122ae654e2391"
+        }
+      ]
+    }
+  }
+}

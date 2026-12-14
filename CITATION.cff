@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Please cite this repository and the ConvNeXt paper when using this software.
+title: GEM-ConvNeXt
+type: software
+authors:
+  - name: GEM-ConvNeXt contributors
+repository-code: https://github.com/GreasyCode-fufu/GEM-ConvNeXt
+version: 1.0.0
