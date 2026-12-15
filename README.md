@@ -35,5 +35,6 @@ python predict.py --weights-dir weights --seed 42 --config configs/eight_forward
 - [最高分推理配置](configs/winner.json) · [8 次前向对照](configs/eight_forward.json)
 - [逐种子完整系统比较](results/system_comparison.csv) · [基线对照](results/plain_convnext_ablation.csv) · [网络和训练消融](results/training_ablation.csv)
 - [原版多尺度消融](results/cle_main_results.csv) · [原图复跑汇总](results/winner_replay.json) · [原版单网跨域消融](results/crossdomain_ablation.csv)
+- [方法创新性说明与机制验证（Claude 开启、Gemini 接续完成）](claude_analysis_20261215/GEM-ConvNeXt_方法创新性说明.md) · [机制验证数据](claude_analysis_20261215/claude_mechanism_analysis.json) · [交接与完成记录](claude_analysis_20261215/HANDOFF_交接说明.md)
 
 源项目为 GEM-ConvNeXt 发布快照和 GEM-ConvNeXt-copy 的 `a1b074b624c3597e44d02988a520b733fc1ca511`。这里保留与 GEM 相关的模型工厂及训练代码，另提供支持本地路径的推理入口。ConvNeXt 上游许可见 [第三方声明](third_party/ConvNeXt-LICENSE.txt)。
